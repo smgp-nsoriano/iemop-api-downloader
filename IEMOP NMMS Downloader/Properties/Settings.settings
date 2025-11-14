@@ -1,0 +1,24 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="IEMOP_NMMS_Downloader.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="SiteName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">SPPC</Value>
+    </Setting>
+    <Setting Name="Units" Type="System.String" Scope="User">
+      <Value Profile="(Default)">03ILIJAN_G01,03ILIJAN_G02</Value>
+    </Setting>
+    <Setting Name="Certificate" Type="System.String" Scope="User">
+      <Value Profile="(Default)">sppc_01_renewed_2025_v2.pfx</Value>
+    </Setting>
+    <Setting Name="Password" Type="System.String" Scope="User">
+      <Value Profile="(Default)">sppc_01</Value>
+    </Setting>
+    <Setting Name="Destination" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Developments\new-iemop-downloader\IEMOP NMMS Downloader\bin\Debug\Data</Value>
+    </Setting>
+    <Setting Name="IsBESS" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

@@ -1,0 +1,4 @@
+ID,PlantName,Units,CertificateName,Password
+1,Sarangani Energy Corporation,14SARANG_U01|14SARANG_U02,sec_01_renewed_2024.pfx,sec_01
+2,Mapalad Power Corporation,10IDPP_G01,mpc_01_renewed_2024.pfx,mpc_01
+3,Western Mindanao Power Corporation,09WMPC_U01|09WMPC_U02|09WMPC_U03|09WMPC_U04|09WMPC_U05|09WMPC_U06|09WMPC_U07|09WMPC_U08|09WMPC_U09|09WMPC_U10,wmpc_01_renewed_2024.pfx,wmpc_01

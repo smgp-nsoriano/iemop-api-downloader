@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:ns2="http://schemas.xmlsoap.org/soap/http" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://exportresults.webmethods.jaxws.abstractionlayer.saf.soa.energy.siemens.com/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns1="http://jaxb.dev.java.net/array" name="ExportResultsServiceImplService" targetNamespace="http://exportresults.webmethods.jaxws.abstractionlayer.saf.soa.energy.siemens.com/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xs:schema targetNamespace="http://jaxb.dev.java.net/array" version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:complexType name="stringArray" final="#all">
+        <xs:sequence>
+          <xs:element minOccurs="0" maxOccurs="unbounded" name="item" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+    </xs:schema>
+  </wsdl:types>
+  <wsdl:message name="exportResults">
+    <wsdl:part name="arg0" type="xsd:string" />
+    <wsdl:part name="arg1" type="ns1:stringArray" />
+    <wsdl:part name="arg2" type="ns1:stringArray" />
+    <wsdl:part name="arg3" type="xsd:string" />
+    <wsdl:part name="arg4" type="ns1:stringArray" />
+    <wsdl:part name="arg5" type="ns1:stringArray" />
+    <wsdl:part name="arg6" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="exportResultsResponse">
+    <wsdl:part name="return" type="xsd:base64Binary" />
+  </wsdl:message>
+  <wsdl:portType name="ExportResultsService">
+    <wsdl:operation name="exportResults">
+      <wsdl:input name="exportResults" message="tns:exportResults" />
+      <wsdl:output name="exportResultsResponse" message="tns:exportResultsResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ExportResultsServiceImplServiceSoapBinding" type="tns:ExportResultsService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="exportResults">
+      <soap:operation soapAction="" style="rpc" />
+      <wsdl:input name="exportResults">
+        <soap:body use="literal" namespace="http://exportresults.webmethods.jaxws.abstractionlayer.saf.soa.energy.siemens.com/" />
+      </wsdl:input>
+      <wsdl:output name="exportResultsResponse">
+        <soap:body use="literal" namespace="http://exportresults.webmethods.jaxws.abstractionlayer.saf.soa.energy.siemens.com/" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ExportResultsServiceImplService">
+    <wsdl:port name="ExportResultsServiceImplPort" binding="tns:ExportResultsServiceImplServiceSoapBinding">
+      <soap:address location="http://pum2pemc:8180/SiemensServices/ExportResultsServiceImpl" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

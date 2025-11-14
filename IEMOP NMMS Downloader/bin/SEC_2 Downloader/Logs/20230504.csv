@@ -1,0 +1,66 @@
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:NO_DATA_RETRIEVED | DownloadTime:05/04/2023 10:03:00 pm-05/04/2023 10:03:12 pm 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:NO_DATA_RETRIEVED | DownloadTime:05/04/2023 10:04:00 pm-05/04/2023 10:04:08 pm 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:NO_DATA_RETRIEVED | DownloadTime:05/04/2023 10:05:00 pm-05/04/2023 10:05:03 pm 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:NO_DATA_RETRIEVED | DownloadTime:05/04/2023 10:10:00 pm-05/04/2023 10:10:11 pm 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:NO_DATA_RETRIEVED | DownloadTime:05/04/2023 10:13:00 pm-05/04/2023 10:13:07 pm 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:NO_DATA_RETRIEVED | DownloadTime:05/04/2023 10:14:00 pm-05/04/2023 10:14:05 pm 
+Data:RTD | PlantName:SEC | Result:NO_DATA_RETRIEVED | DownloadTime:05/04/2023 10:18:00 pm-05/04/2023 10:18:12 pm 
+Data:DTC | PlantName:SEC | Result:ERROR | DownloadTime:05/04/2023 10:19:00 pm-05/04/2023 10:19:00 pm 
+Data:HAP | PlantName:SEC | Result:ERROR | DownloadTime:05/04/2023 10:20:00 pm-05/04/2023 10:20:00 pm 
+Data:DAP | PlantName:SEC | Result:ERROR | DownloadTime:05/04/2023 10:20:00 pm-05/04/2023 10:20:00 pm 
+Data:RTD | PlantName:SEC | Result:SUCCESS | DownloadTime:05/04/2023 10:23:00 pm-05/04/2023 10:23:01 pm 
+Data:DTC | PlantName:SEC | Result:SUCCESS | DownloadTime:05/04/2023 10:24:00 pm-05/04/2023 10:24:02 pm 
+Data:HAP | PlantName:SEC | Result:SUCCESS | DownloadTime:05/04/2023 10:25:00 pm-05/04/2023 10:25:02 pm 
+Data:RTD | PlantName:SEC | Result:SUCCESS | DownloadTime:05/04/2023 10:28:00 pm-05/04/2023 10:28:01 pm 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 10:35:00 PM-5/4/2023 10:35:22 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 10:38:00 PM-5/4/2023 10:38:21 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:39:00 PM-5/4/2023 10:39:10 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:40:00 PM-5/4/2023 10:40:07 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:43:00 PM-5/4/2023 10:43:09 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:44:00 PM-5/4/2023 10:44:06 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:45:00 PM-5/4/2023 10:45:07 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:48:00 PM-5/4/2023 10:48:09 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 10:49:00 PM-5/4/2023 10:49:42 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 10:50:00 PM-5/4/2023 10:50:21 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:53:00 PM-5/4/2023 10:53:08 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:54:00 PM-5/4/2023 10:54:10 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:55:00 PM-5/4/2023 10:55:04 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:58:00 PM-5/4/2023 10:58:07 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 10:59:00 PM-5/4/2023 10:59:03 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:00:00 PM-5/4/2023 11:00:03 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:03:00 PM-5/4/2023 11:03:03 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:04:00 PM-5/4/2023 11:04:42 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:05:00 PM-5/4/2023 11:05:02 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:08:00 PM-5/4/2023 11:08:21 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:09:00 PM-5/4/2023 11:09:21 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:10:00 PM-5/4/2023 11:10:02 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:13:00 PM-5/4/2023 11:13:21 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:14:00 PM-5/4/2023 11:14:03 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:15:00 PM-5/4/2023 11:15:21 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:18:00 PM-5/4/2023 11:18:01 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:19:00 PM-5/4/2023 11:19:03 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:20:00 PM-5/4/2023 11:20:02 PM 
+Data:DAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:20:00 PM-5/4/2023 11:20:03 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:23:00 PM-5/4/2023 11:23:21 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:24:00 PM-5/4/2023 11:24:03 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:25:00 PM-5/4/2023 11:25:42 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:28:00 PM-5/4/2023 11:28:02 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:29:00 PM-5/4/2023 11:29:42 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:30:00 PM-5/4/2023 11:30:01 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:33:00 PM-5/4/2023 11:33:02 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:34:00 PM-5/4/2023 11:34:42 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:35:00 PM-5/4/2023 11:35:21 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:38:00 PM-5/4/2023 11:38:02 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:39:00 PM-5/4/2023 11:39:02 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:40:00 PM-5/4/2023 11:40:42 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:43:00 PM-5/4/2023 11:43:02 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:44:00 PM-5/4/2023 11:44:42 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:45:00 PM-5/4/2023 11:45:02 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:48:00 PM-5/4/2023 11:48:01 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:49:00 PM-5/4/2023 11:49:02 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:50:00 PM-5/4/2023 11:50:02 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SUCCESS | DownloadTime:5/4/2023 11:53:00 PM-5/4/2023 11:53:01 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:54:00 PM-5/4/2023 11:54:42 PM 
+Data:HAP | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:55:00 PM-5/4/2023 11:55:21 PM 
+Data:RTD | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:58:00 PM-5/4/2023 11:58:21 PM 
+Data:DTC | PlantName:Sarangani Energy Corporation | Result:SERVICEREFERENCE_ERROR | DownloadTime:5/4/2023 11:59:00 PM-5/4/2023 11:59:21 PM 
